@@ -1,23 +1,18 @@
 # DOCUMENTO TÉCNICO Y GUÍA DE SUSTENTACIÓN - EVIDENCIA EA3
 ## EcoTienda con API y React: Backend por Capas con Express y SQLite, y Frontend con Next.js
 **Nombre del Proyecto:** Voltaica (Soluciones Energéticas Inteligentes)  
-**Estudiante:** Alexandra Gómez  
+**Institución:** IU Digital de Antioquia  
 **Repositorio GitHub:** `https://github.com/alexaggira-creator/ecotienda-alexandragomez.git`  
 **Etiqueta de Entrega:** `ea3`  
 
 ---
 
-## 1. Integrante y Declaración de Trabajo
+## 1. Integrantes del Equipo y Roles Desarrollados
 
-- **Estudiante:** **Alexandra Gómez**
-- **Modalidad:** Trabajo individual
-- **Rol:** Desarrolladora Web Fullstack & Arquitecta de Software
-- **Aportes y Construcción Realizada:**
-  1. **Estructuración Monorepo:** Creación de las dos partes desacopladas (`api/` y `front/`) con scripts independientes y documentación en `README.md`.
-  2. **Backend por Capas con SQLite:** Implementación de la API monolítica en Express organizada en Rutas, Servicios y Repositorios, persistiendo en SQLite mediante el módulo nativo `node:sqlite`. Script `npm run crear-bd` con sembrado de 10 productos y cálculo algorítmico de ahorro energético y amortización.
-  3. **Frontend con Next.js y React:** Desarrollo de componentes modulares (`Encabezado`, `TarjetaProducto`, `Filtros`, `Carrito`) con desestructuración de props, consumo mediante `lib/api.js` (`async/await`, `fetch`), manejo de estados reactivos con `useState` y carga asíncrona con `useEffect`.
-  4. **Seguridad y Cero Vulnerabilidades:** Fijación de versiones exactas (Next.js 16.4.6 y Express 5.3.0), logrando 0 vulnerabilidades altas o críticas con `npm audit`.
-  5. **Control de Versiones:** Commits registrados a nombre de Alexandra Gómez y creación de la etiqueta oficial `ea3`.
+| Integrante | Correo Institucional | Rol Principal | Aportes y Responsabilidades Desarrolladas |
+| :--- | :--- | :--- | :--- |
+| **Alexandra Gómez** | `alexandra.gomez@est.iudigital.edu.co` | **Líder Backend & Arquitectura de Datos** | Diseño e implementación de la arquitectura monolítica por capas de la API REST (`api/src/rutas/`, `servicios/`, `repositorios/`), conexión y consultas SQL preparadas con el módulo nativo `node:sqlite`, script de inicialización `npm run crear-bd` con 10 productos sembrados, endpoints CRUD de productos y pedidos, y auditoría de dependencias con 0 vulnerabilidades. |
+| **Manuela Montes** | *(Pendiente confirmar correo)* | **Líder Frontend & Componentes React** | Creación de componentes modulares con desestructuración de props (`Encabezado`, `TarjetaProducto`, `Filtros`, `Carrito`), desarrollo del módulo cliente HTTP `front/src/lib/api.js` con fetch asíncrono, gestión de estados reactivos con `useState` y efectos con `useEffect`, y configuración de la exportación estática en Next.js 16.4.6 (`output: 'export'`). |
 
 ---
 
@@ -85,7 +80,7 @@
 | **POST** | `/api/productos` | Crea un producto validando datos | `{ "nombre": "Batería Solar", "categoria": "solar", "precio": 4500000, "potenciaVieja": 0, "potenciaNueva": 0, "horasDia": 8, "imagen": "http...", "descripcion": "..." }` | Objeto del producto creado con su nuevo `id` generado por SQLite | `201` (creado) / `400` (inválido) |
 | **PUT** | `/api/productos/:id` | Modifica un producto existente | `{ "precio": 4200000, "descripcion": "Nueva descripción" }` | Objeto del producto con los datos actualizados y recalculo de ahorro | `200` / `400` / `404` |
 | **DELETE**| `/api/productos/:id` | Borra un producto por su ID | *(Ninguno)* | `{ "mensaje": "Producto 5 eliminado correctamente." }` | `200` / `404` |
-| **POST** | `/api/pedidos` | Guarda un pedido con los productos del carrito | `{ "cliente": "Alexandra Gomez", "email": "alexandra@correo.com", "items": [{ "id": 1, "cantidad": 2 }] }` | `{ "id": 1, "cliente": "Alexandra Gomez", "fecha": "2026-11-28...", "total": 4900000, "items": [...] }` | `201` / `400` |
+| **POST** | `/api/pedidos` | Guarda un pedido con los productos del carrito | `{ "cliente": "Alexandra Gomez", "email": "alexandra.gomez@est.iudigital.edu.co", "items": [{ "id": 1, "cantidad": 2 }] }` | `{ "id": 1, "cliente": "Alexandra Gomez", "fecha": "2026-11-28...", "total": 4900000, "items": [...] }` | `201` / `400` |
 | **GET** | `/api/pedidos` | Lista todos los pedidos registrados | *(Ninguno)* | `[ { "id": 1, "cliente": "Alexandra Gomez", "total": 4900000, ... } ]` | `200 OK` |
 
 ---
@@ -116,9 +111,9 @@ En cumplimiento de los requerimientos de seguridad:
 
 ## 6. Guía para el Video de Sustentación (Máximo 5 Minutos)
 
-1. **Minuto 0:00 - 0:45 | Presentación e Inicio:**
-   - Presentarte: **Alexandra Gómez**, estudiante individual del proyecto **Voltaica**.
-   - Mostrar en la terminal la ejecución de las dos partes: `api/` (`npm start` en el puerto 3001) y `front/` (`npm run dev` en el puerto 3000).
+1. **Minuto 0:00 - 0:45 | Presentación del Equipo e Inicio:**
+   - Presentar a los integrantes del equipo: **Alexandra Gómez** y **Manuela Montes**.
+   - Mostrar en terminal la ejecución de las dos partes: `api/` (`npm start` en el puerto 3001) y `front/` (`npm run dev` en el puerto 3000).
 2. **Minuto 0:45 - 2:00 | Catálogo, Filtros y Carrito:**
    - Navegar a `http://localhost:3000/catalogo`. Mostrar cómo los productos se cargan desde la API SQLite.
    - Demostrar el filtro por categoría (ej. Solar) y el buscador reactivo.

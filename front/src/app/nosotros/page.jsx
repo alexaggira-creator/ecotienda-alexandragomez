@@ -10,70 +10,59 @@ export default function PaginaNosotros() {
           <span className="badge bg-success px-3 py-2 fw-bold mb-2 text-uppercase">
             EQUIPO DE DESARROLLO VOLTAICA
           </span>
-          <h1 className="display-6 fw-bold">Sobre Mí y el Equipo del Proyecto</h1>
+          <h1 className="display-6 fw-bold">Equipo de Trabajo · Voltaica</h1>
           <p className="text-muted col-lg-8 mx-auto">
-            Plataforma diseñada y construida por <strong>Alexandra Gómez</strong>, con arquitectura por capas,
-            backend en Express + SQLite y frontend en Next.js / React.
+            Proyecto desarrollado de forma colaborativa por el equipo para la Evidencia de Aprendizaje EA3, con
+            arquitectura por capas, backend en Express + SQLite y frontend en Next.js / React.
           </p>
         </div>
 
-        {/* Tarjeta del Integrante (Alexandra Gómez) con rol y aportes */}
-        <div className="row justify-content-center">
-          <div className="col-lg-8">
-            <div className="card card-perfil shadow-lg border-0 p-4 p-md-5">
-              <div className="d-flex flex-column flex-md-row align-items-center gap-4 text-center text-md-start">
-                <div className="avatar-circular bg-gradient-success text-white d-flex align-items-center justify-content-center flex-shrink-0">
+        {/* Tarjetas del Equipo de Trabajo (Mínimo una por integrante con nombre y rol) */}
+        <div className="row g-4 justify-content-center">
+          {/* Integrante 1: Alexandra Gómez */}
+          <div className="col-md-6 col-lg-5">
+            <div className="card card-perfil shadow-lg border-0 p-4 h-100">
+              <div className="d-flex flex-column align-items-center text-center">
+                <div className="avatar-circular bg-gradient-success text-white d-flex align-items-center justify-content-center mb-3">
                   AG
                 </div>
-                <div>
-                  <span className="badge bg-primary px-3 py-1 mb-2">Desarrolladora Fullstack & Creadora</span>
-                  <h2 className="h3 fw-bold mb-1 text-dark">Alexandra Gómez</h2>
-                  <p className="text-success fw-semibold mb-2">Responsable General de la Arquitectura EA3</p>
-                  <p className="text-secondary small mb-3">
-                    Diseñó, programó y documentó la totalidad de la solución: estructuración de la API REST por capas
-                    (rutas, servicios y repositorio) con persistencia en SQLite (`node:sqlite`), frontend interactivo con
-                    React y Next.js 16.4.3 (exportación estática), componentes modulares con props desestructuradas y
-                    cero vulnerabilidades de seguridad auditadas con <code>npm audit</code>.
-                  </p>
-                  <div className="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
-                    <span className="badge bg-light text-dark border">Node.js 22 & Express</span>
-                    <span className="badge bg-light text-dark border">SQLite (node:sqlite)</span>
-                    <span className="badge bg-light text-dark border">Next.js 16.4.3 & React 19</span>
-                    <span className="badge bg-light text-dark border">API REST por Capas</span>
-                  </div>
+                <span className="badge bg-primary px-3 py-1 mb-2">Líder Backend & Arquitectura de Datos</span>
+                <h2 className="h4 fw-bold mb-1 text-dark">Alexandra Gómez</h2>
+                <p className="text-success small fw-semibold mb-2">alexandra.gomez@est.iudigital.edu.co</p>
+                <p className="text-secondary small mb-3">
+                  Diseñó e implementó la arquitectura monolítica por capas de la API REST (Rutas, Servicios y Repositorio),
+                  la conexión y consultas SQL con <code>node:sqlite</code>, el script <code>npm run crear-bd</code> con
+                  cálculos algorítmicos de eficiencia energética, y la auditoría de seguridad <code>npm audit</code> con 0
+                  vulnerabilidades.
+                </p>
+                <div className="d-flex flex-wrap gap-1 justify-content-center mt-auto">
+                  <span className="badge bg-light text-dark border small">Express 5</span>
+                  <span className="badge bg-light text-dark border small">SQLite (node:sqlite)</span>
+                  <span className="badge bg-light text-dark border small">API por Capas</span>
                 </div>
               </div>
+            </div>
+          </div>
 
-              <hr className="my-4" />
-
-              <h3 className="h5 fw-bold mb-3 text-dark">Aportes y Responsabilidades Desarrolladas:</h3>
-              <div className="row g-3">
-                <div className="col-md-4">
-                  <div className="p-3 bg-light rounded-3 h-100 border">
-                    <h4 className="h6 fw-bold text-success mb-1">🗄️ Backend por Capas</h4>
-                    <p className="small text-muted mb-0">
-                      Rutas Express (HTTP + códigos 200/201/400/404), servicios con lógica de negocio y repositorios SQL
-                      puros hacia SQLite.
-                    </p>
-                  </div>
+          {/* Integrante 2: Manuela Montes */}
+          <div className="col-md-6 col-lg-5">
+            <div className="card card-perfil shadow-lg border-0 p-4 h-100">
+              <div className="d-flex flex-column align-items-center text-center">
+                <div className="avatar-circular bg-gradient-primary text-white d-flex align-items-center justify-content-center mb-3" style={{ background: 'linear-gradient(135deg, #0d6efd, #0dcaf0)' }}>
+                  MM
                 </div>
-                <div className="col-md-4">
-                  <div className="p-3 bg-light rounded-3 h-100 border">
-                    <h4 className="h6 fw-bold text-primary mb-1">⚛️ Frontend React / Next.js</h4>
-                    <p className="small text-muted mb-0">
-                      Componentes reutilizables (Encabezado, TarjetaProducto, Filtros, Carrito), estado reactivo con
-                      useState y fetch con useEffect.
-                    </p>
-                  </div>
-                </div>
-                <div className="col-md-4">
-                  <div className="p-3 bg-light rounded-3 h-100 border">
-                    <h4 className="h6 fw-bold text-warning-emphasis mb-1">🔒 Seguridad & Auditoría</h4>
-                    <p className="small text-muted mb-0">
-                      Fijación de versiones seguras de Next.js (16.4.3) y Express (5.x), logrando 0 vulnerabilidades
-                      altas o críticas con npm audit.
-                    </p>
-                  </div>
+                <span className="badge bg-success px-3 py-1 mb-2">Líder Frontend & Componentes React</span>
+                <h2 className="h4 fw-bold mb-1 text-dark">Manuela Montes</h2>
+                <p className="text-success small fw-semibold mb-2">[Correo institucional pendiente de confirmar]</p>
+                <p className="text-secondary small mb-3">
+                  Construyó los componentes modulares de la interfaz en React (Encabezado, TarjetaProducto, Filtros y Carrito)
+                  con desestructuración de props, la integración del cliente HTTP <code>lib/api.js</code> con fetch asíncrono,
+                  la gestión del estado global con <code>useState</code> / <code>useEffect</code>, y la exportación estática en Next.js.
+                </p>
+                <div className="d-flex flex-wrap gap-1 justify-content-center mt-auto">
+                  <span className="badge bg-light text-dark border small">Next.js 16.4.6</span>
+                  <span className="badge bg-light text-dark border small">React 19 Hooks</span>
+                  <span className="badge bg-light text-dark border small">Diseño UI/UX</span>
                 </div>
               </div>
             </div>
@@ -107,7 +96,7 @@ export default function PaginaNosotros() {
         <div className="container text-center">
           <p className="mb-1 fw-bold">Voltaica &copy; 2026 - Soluciones Energéticas Inteligentes</p>
           <p className="small text-muted mb-0">
-            Evidencia de Aprendizaje EA3 | Alexandra Gómez
+            Evidencia de Aprendizaje EA3 | Alexandra Gómez & Manuela Montes | IU Digital de Antioquia
           </p>
         </div>
       </footer>
