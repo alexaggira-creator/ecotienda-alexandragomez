@@ -12,7 +12,7 @@
 | Integrante | Correo Institucional | Rol Principal | Aportes y Responsabilidades Desarrolladas |
 | :--- | :--- | :--- | :--- |
 | **Alexandra Gómez** | `alexandra.gomez@est.iudigital.edu.co` | **Líder Backend & Arquitectura de Datos** | Diseño e implementación de la arquitectura monolítica por capas de la API REST (`api/src/rutas/`, `servicios/`, `repositorios/`), conexión y consultas SQL preparadas con el módulo nativo `node:sqlite`, script de inicialización `npm run crear-bd` con 10 productos sembrados, endpoints CRUD de productos y pedidos, y auditoría de dependencias con 0 vulnerabilidades. |
-| **Manuela Montes** | *(Pendiente confirmar correo)* | **Líder Frontend & Componentes React** | Creación de componentes modulares con desestructuración de props (`Encabezado`, `TarjetaProducto`, `Filtros`, `Carrito`), desarrollo del módulo cliente HTTP `front/src/lib/api.js` con fetch asíncrono, gestión de estados reactivos con `useState` y efectos con `useEffect`, y configuración de la exportación estática en Next.js 16.4.6 (`output: 'export'`). |
+| **Manuela Montes** | `angie.montes@est.iudigital.edu.co` | **Líder Frontend & Componentes React** | Creación de componentes modulares con desestructuración de props (`Encabezado`, `TarjetaProducto`, `Filtros`, `Carrito`), desarrollo del módulo cliente HTTP `front/src/lib/api.js` con fetch asíncrono, gestión de estados reactivos con `useState` y efectos con `useEffect`, y configuración de la exportación estática en Next.js 16.4.6 (`output: 'export'`). |
 
 ---
 
@@ -112,7 +112,7 @@ En cumplimiento de los requerimientos de seguridad:
 ## 6. Guía para el Video de Sustentación (Máximo 5 Minutos)
 
 1. **Minuto 0:00 - 0:45 | Presentación del Equipo e Inicio:**
-   - Presentar a los integrantes del equipo: **Alexandra Gómez** y **Manuela Montes**.
+   - Presentar a las integrantes del equipo: **Alexandra Gómez** (`alexandra.gomez@est.iudigital.edu.co`) y **Manuela Montes** (`angie.montes@est.iudigital.edu.co`).
    - Mostrar en terminal la ejecución de las dos partes: `api/` (`npm start` en el puerto 3001) y `front/` (`npm run dev` en el puerto 3000).
 2. **Minuto 0:45 - 2:00 | Catálogo, Filtros y Carrito:**
    - Navegar a `http://localhost:3000/catalogo`. Mostrar cómo los productos se cargan desde la API SQLite.

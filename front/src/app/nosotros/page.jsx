@@ -53,7 +53,7 @@ export default function PaginaNosotros() {
                 </div>
                 <span className="badge bg-success px-3 py-1 mb-2">Líder Frontend & Componentes React</span>
                 <h2 className="h4 fw-bold mb-1 text-dark">Manuela Montes</h2>
-                <p className="text-success small fw-semibold mb-2">[Correo institucional pendiente de confirmar]</p>
+                <p className="text-success small fw-semibold mb-2">angie.montes@est.iudigital.edu.co</p>
                 <p className="text-secondary small mb-3">
                   Construyó los componentes modulares de la interfaz en React (Encabezado, TarjetaProducto, Filtros y Carrito)
                   con desestructuración de props, la integración del cliente HTTP <code>lib/api.js</code> con fetch asíncrono,
