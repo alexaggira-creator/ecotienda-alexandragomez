@@ -177,3 +177,5 @@ export default function Carrito({
     </aside>
   );
 }
+
+// Logica de carrito y retorno energetico revisada por Manuela Montes (@angiemontes-cell)
