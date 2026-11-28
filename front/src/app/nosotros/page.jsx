@@ -12,12 +12,12 @@ export default function PaginaNosotros() {
           </span>
           <h1 className="display-6 fw-bold">Equipo de Trabajo · Voltaica</h1>
           <p className="text-muted col-lg-8 mx-auto">
-            Proyecto desarrollado de forma colaborativa por el equipo para la Evidencia de Aprendizaje EA3, con
+            Proyecto desarrollado de forma colaborativa para la Evidencia de Aprendizaje EA3, con
             arquitectura por capas, backend en Express + SQLite y frontend en Next.js / React.
           </p>
         </div>
 
-        {/* Tarjetas del Equipo de Trabajo (Mínimo una por integrante con nombre y rol) */}
+        {/* Tarjetas del Equipo de Trabajo */}
         <div className="row g-4 justify-content-center">
           {/* Integrante 1: Alexandra Gómez */}
           <div className="col-md-6 col-lg-5">
@@ -28,7 +28,18 @@ export default function PaginaNosotros() {
                 </div>
                 <span className="badge bg-primary px-3 py-1 mb-2">Líder Backend & Arquitectura de Datos</span>
                 <h2 className="h4 fw-bold mb-1 text-dark">Alexandra Gómez</h2>
-                <p className="text-success small fw-semibold mb-2">alexandra.gomez@est.iudigital.edu.co</p>
+                <p className="text-muted small mb-1">
+                  <strong>GitHub:</strong>{' '}
+                  <a
+                    href="https://github.com/alexaggira-creator"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-decoration-none text-success fw-bold"
+                  >
+                    @alexaggira-creator
+                  </a>
+                </p>
+                <p className="text-secondary small fw-semibold mb-3">alexaggira@gmail.com</p>
                 <p className="text-secondary small mb-3">
                   Diseñó e implementó la arquitectura monolítica por capas de la API REST (Rutas, Servicios y Repositorio),
                   la conexión y consultas SQL con <code>node:sqlite</code>, el script <code>npm run crear-bd</code> con
@@ -48,12 +59,20 @@ export default function PaginaNosotros() {
           <div className="col-md-6 col-lg-5">
             <div className="card card-perfil shadow-lg border-0 p-4 h-100">
               <div className="d-flex flex-column align-items-center text-center">
-                <div className="avatar-circular bg-gradient-primary text-white d-flex align-items-center justify-content-center mb-3" style={{ background: 'linear-gradient(135deg, #0d6efd, #0dcaf0)' }}>
+                <div
+                  className="avatar-circular bg-gradient-primary text-white d-flex align-items-center justify-content-center mb-3"
+                  style={{ background: 'linear-gradient(135deg, #0d6efd, #0dcaf0)' }}
+                >
                   MM
                 </div>
                 <span className="badge bg-success px-3 py-1 mb-2">Líder Frontend & Componentes React</span>
                 <h2 className="h4 fw-bold mb-1 text-dark">Manuela Montes</h2>
-                <p className="text-success small fw-semibold mb-2">angie.montes@est.iudigital.edu.co</p>
+                <p className="text-muted small mb-1">
+                  <strong>Correo institucional:</strong> angie.montes@est.iudigital.edu.co
+                </p>
+                <p className="text-secondary small fw-semibold mb-3">
+                  <em>[GitHub en proceso de actualización]</em>
+                </p>
                 <p className="text-secondary small mb-3">
                   Construyó los componentes modulares de la interfaz en React (Encabezado, TarjetaProducto, Filtros y Carrito)
                   con desestructuración de props, la integración del cliente HTTP <code>lib/api.js</code> con fetch asíncrono,
