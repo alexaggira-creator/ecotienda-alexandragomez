@@ -72,3 +72,5 @@ export default function TarjetaProducto({ producto, onAgregar }) {
     </article>
   );
 }
+
+// Componente modular optimizado por Manuela Montes (@angiemontes-cell)
