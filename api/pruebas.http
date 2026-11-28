@@ -1,0 +1,82 @@
+### Pruebas de la API REST - Voltaica (Extensión REST Client / Thunder Client)
+@baseUrl = http://localhost:3001/api
+
+### 1. Estado de la API
+GET {{baseUrl}}/estado
+
+### 2. Listar todos los productos
+GET {{baseUrl}}/productos
+
+### 3. Listar productos filtrados por categoría (solar)
+GET {{baseUrl}}/productos?categoria=solar
+
+### 4. Obtener un producto por ID exitoso (200)
+GET {{baseUrl}}/productos/1
+
+### 5. Obtener un producto inexistente - Caso de Error (404)
+GET {{baseUrl}}/productos/9999
+
+### 6. Crear un producto nuevo exitoso (201)
+POST {{baseUrl}}/productos
+Content-Type: application/json
+
+{
+  "nombre": "Batería de Litio Solar 5kWh",
+  "categoria": "solar",
+  "precio": 6500000,
+  "potenciaVieja": 0,
+  "potenciaNueva": 0,
+  "horasDia": 8,
+  "imagen": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=600&q=80",
+  "descripcion": "Acumulador residencial de energía solar para cortes tarifarios."
+}
+
+### 7. Crear un producto con datos inválidos - Caso de Error (400)
+POST {{baseUrl}}/productos
+Content-Type: application/json
+
+{
+  "nombre": "A",
+  "categoria": "invalida",
+  "precio": -500
+}
+
+### 8. Modificar un producto (200)
+PUT {{baseUrl}}/productos/1
+Content-Type: application/json
+
+{
+  "precio": 2390000,
+  "descripcion": "Compresor Digital Inverter con 62% de ahorro certificado."
+}
+
+### 9. Borrar un producto (200)
+DELETE {{baseUrl}}/productos/10
+
+### 10. Borrar un producto inexistente - Caso de Error (404)
+DELETE {{baseUrl}}/productos/9999
+
+### 11. Guardar un pedido con el carrito (201)
+POST {{baseUrl}}/pedidos
+Content-Type: application/json
+
+{
+  "cliente": "Alexandra Gomez",
+  "email": "alexandra.gomez@gmail.com",
+  "items": [
+    { "id": 1, "cantidad": 1 },
+    { "id": 4, "cantidad": 2 }
+  ]
+}
+
+### 12. Guardar un pedido inválido sin items - Caso de Error (400)
+POST {{baseUrl}}/pedidos
+Content-Type: application/json
+
+{
+  "cliente": "Al",
+  "items": []
+}
+
+### 13. Listar todos los pedidos (200)
+GET {{baseUrl}}/pedidos

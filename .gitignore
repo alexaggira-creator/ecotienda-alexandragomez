@@ -3,4 +3,13 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+css/estilos.css.map
+Documento_Tecnico_Voltaica_APA7.pdf
 
+# Base de datos local SQLite (requisito: no se sube al repo)
+api/datos/*.db
+api/datos/*.db-journal
+
+# Next.js export y compilacion
+front/.next/
+front/out/
