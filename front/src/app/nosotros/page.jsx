@@ -39,7 +39,7 @@ export default function PaginaNosotros() {
                     @alexaggira-creator
                   </a>
                 </p>
-                <p className="text-secondary small fw-semibold mb-3">alexaggira@gmail.com</p>
+                <p className="text-secondary small fw-semibold mb-3">alexandra.gomez@est.iudigital.edu.co</p>
                 <p className="text-secondary small mb-3">
                   Diseñó e implementó la arquitectura monolítica por capas de la API REST (Rutas, Servicios y Repositorio),
                   la conexión y consultas SQL con <code>node:sqlite</code>, el script <code>npm run crear-bd</code> con
@@ -68,11 +68,17 @@ export default function PaginaNosotros() {
                 <span className="badge bg-success px-3 py-1 mb-2">Líder Frontend & Componentes React</span>
                 <h2 className="h4 fw-bold mb-1 text-dark">Manuela Montes</h2>
                 <p className="text-muted small mb-1">
-                  <strong>Correo institucional:</strong> angie.montes@est.iudigital.edu.co
+                  <strong>GitHub:</strong>{' '}
+                  <a
+                    href="https://github.com/angiemontes-cell"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-decoration-none text-primary fw-bold"
+                  >
+                    @angiemontes-cell
+                  </a>
                 </p>
-                <p className="text-secondary small fw-semibold mb-3">
-                  <em>[GitHub en proceso de actualización]</em>
-                </p>
+                <p className="text-secondary small fw-semibold mb-3">angie.montes@est.iudigital.edu.co</p>
                 <p className="text-secondary small mb-3">
                   Construyó los componentes modulares de la interfaz en React (Encabezado, TarjetaProducto, Filtros y Carrito)
                   con desestructuración de props, la integración del cliente HTTP <code>lib/api.js</code> con fetch asíncrono,
